@@ -1,0 +1,11 @@
+{
+  "name": "mahdi-builder",
+  "displayName": "Mahdi Builder",
+  "version": "1.0.0",
+  "description": "Personal multi-agent software factory for Web Full-stack, Python/FastAPI + Google ADK/Gemini API, Mobile/Desktop, and CLI automation projects.",
+  "suggestedPrompts": [
+    "Architect and build a new full-stack Next.js + TypeScript app",
+    "Create a Python FastAPI service with a Google ADK / Gemini API agent",
+    "Scaffold a cross-platform mobile or desktop app with strict tests"
+  ]
+}
